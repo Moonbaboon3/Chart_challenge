@@ -97,7 +97,7 @@ h3{
 .mainCard > div {
     display: flex;
     height: 200px;
-    width: 350px;
+    width: 100%;
     justify-content: space-between;
 }
 
