@@ -5,6 +5,12 @@
 
 }
 
+@media (max-width:480px) {
+    svg{
+        width: 72px;
+    }
+}
+
 /*----------------------Head----------------------------*/
 section.head {
     display: flex;

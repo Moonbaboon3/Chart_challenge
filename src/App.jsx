@@ -29,7 +29,7 @@ const bars = days.map((weekday, index) =><Bar
 
 function App() {
   return(
-    <>
+    <main>
     <Head balance = {'921.48'}></Head>
     <div className='mainCard'>
       
@@ -48,7 +48,7 @@ function App() {
 
     </section>
     </div>
-    </>
+    </main>
   )
  
 }
