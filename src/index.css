@@ -1,0 +1,17 @@
+
+
+body {
+    margin: 0;
+    background-color: hsl(26, 66%, 93%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#root {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+

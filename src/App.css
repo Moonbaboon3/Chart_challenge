@@ -1,0 +1,152 @@
+:root {
+  --dark-brown: hsl(25, 47%, 15%);
+  --light-brown: hsl(28, 10%, 53%);
+  --gray: hsl(26, 66%, 93%)
+
+}
+
+/*----------------------Head----------------------------*/
+section.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: hsl(10, 79%, 65%);
+    padding: 0 14px 0 14px;
+    height: 80px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.head > div h4 {
+    margin: 10px 0 5px 0;
+    color: white;
+}
+
+.head div > h2 {
+    margin: 0;
+    color: white;
+    font-size: 22px;
+}
+
+
+
+
+svg {max-width: 6vw;max-height: 6vh;}
+
+/*----------------------------------Bar---------------------------------------*/
+.fullBar {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.fullBar h4{
+    margin : 0 0 4px 0;
+    background-color: var(--dark-brown);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius:4px;
+    visibility: hidden;
+    font-size: 12px;
+    height: 28px;
+    width: 50px;
+}
+
+.fullBar:hover h4 {
+  visibility: visible;
+}
+
+.bar{
+  width: 35px;
+  border-radius: 4px;
+  align-items: center;
+  display: flex;
+  background-color: var(--bar-color);
+
+}
+
+.fullBar:hover div{
+  background-color: var(--bar-hover-color);
+  animation:ease;
+  animation-duration: 1s;
+}
+
+h1{
+  font-size: 27px;
+}
+h3{
+  color: hsl(28, 10%, 53%);
+  font-size: medium;
+  align-self: center;
+}
+
+
+
+.mainCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(255, 250, 250);
+    padding: 16px;
+    border-radius: 10px;
+}
+
+.mainCard > div {
+    display: flex;
+    height: 200px;
+    width: 350px;
+    justify-content: space-between;
+}
+
+
+
+section.bottom {
+    display: flex;
+    align-items: center;
+    width: -webkit-fill-available;
+    justify-content:space-between
+    
+}
+
+.month-tot {
+    margin-right: 85px;
+}
+
+.month-tot h3 {
+    margin-bottom: 0px;
+}
+
+.month-tot h1 {
+    margin-bottom: 13px;
+    margin-top: 3px;
+    font-size: xx-large;
+}
+
+.percent-left h4 {
+    margin-bottom: 0px;
+    font-size: small;
+    justify-self: end;
+}
+
+.percent-left h3 {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+
+
+.mainCard > h1 {
+    width: -webkit-fill-available;
+    font-size: 26px;
+    margin: 0;
+}
+
+hr {
+    width: -webkit-fill-available;
+    background-color: hsl(0deg 3.57% 85.47%);
+    height: 0.1px;
+}
+
