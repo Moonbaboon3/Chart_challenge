@@ -9,11 +9,11 @@ function calcBarHeight(num){
 }
 
 function setCurrDayColor(day, currDay){
-  return day == currDay? 'hsl(186, 34%, 65%)' : 'hsl(10, 79%, 65%)'
+  return day = currDay? 'hsl(186, 34%, 65%)' : 'hsl(10, 79%, 65%)'
 }
 
 function setHoverColor(day,currDay){
-  return day == currDay? 'hsl(187, 100%, 81%)' : 'hsl(10, 96%, 80%)'
+  return day = currDay? 'hsl(187, 100%, 81%)' : 'hsl(10, 96%, 80%)'
 }
 
 const date = new Date();
